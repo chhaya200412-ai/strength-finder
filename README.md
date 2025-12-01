@@ -1,16 +1,46 @@
-# React + Vite
+Strength Finder – 15-Question Self-Awareness Quiz
+A beautifully designed interactive Strength Finder Quiz built using React, Vite, and Tailwind CSS.
+This 15-question assessment helps users reflect on their core strengths across:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Self-Awareness
 
-Currently, two official plugins are available:
+Emotional Intelligence
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Resilience
 
-## React Compiler
+Growth Mindset
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Influence & Leadership
 
-## Expanding the ESLint configuration
+Designed as a fast, insightful, engaging tool for personal development, coaching sessions, or assessment booths.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✨ Features
+🎯 15 carefully crafted questions measuring key personal strengths
+
+📊 Progress bar to track question completion
+
+🎨 Clean UI with smooth animations
+
+🌈 Beautiful gradient background for a modern feel
+
+📱 Fully responsive (mobile-friendly)
+
+⚡ Built with React + Vite for blazing fast performance
+
+🎁 Generates a strength profile summary at the end
+
+🚀 Live Demo
+(You can paste your Vercel/Netlify link here after deployment)
+
+👉 Coming Soon…
+
+🛠️ Tech Stack
+React (Vite)
+
+Tailwind CSS
+
+JavaScript (ES6+)
+
+React Confetti (optional celebration animation)
+
+Vercel / Netlify (Deployment)
